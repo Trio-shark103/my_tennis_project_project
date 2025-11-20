@@ -8,3 +8,6 @@ class Member(models.Model):
     joined_date = models.DateField(null=True)
     
     
+    # using string representation function to make every record object in the admin.url be more readable.
+    # def __str__(self):
+    #     return  f"{self.firstname} {self.lastname}"
